@@ -1,0 +1,455 @@
+body {
+	background-color: #10002b;
+	font-family: "Open Sans", sans-serif;
+	min-height: 100vh;
+	background: linear-gradient(
+		180deg,
+		#1a1f3b 0%,
+		#1b1a45 25%,
+		#22104d 50%,
+		#100826 100%
+	);
+}
+
+span {
+	color: white;
+}
+header nav {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-top: 20px;
+	padding: 10px 100px;
+	white-space: nowrap;
+}
+
+nav ul {
+	list-style: none;
+	align-items: center;
+	display: flex;
+	gap: 50px;
+}
+
+li a:hover {
+	color: #00dcfe;
+}
+
+li a {
+	text-decoration: none;
+	color: white;
+}
+#principal {
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	margin-top: 40px;
+	gap: 6px;
+}
+
+#card {
+	display: flex;
+	margin-top: 150px;
+	position: relative;
+	justify-content: center;
+}
+
+#seta1 {
+	margin-top: 200px;
+	width: 150px;
+	height: 150px;
+}
+
+#seta2 {
+	margin-top: 200px;
+	width: 150px;
+	height: 150px;
+}
+
+#comentario {
+	color: #6f7076;
+	font-size: 19px;
+	margin-right: 40px;
+}
+
+#principal h1 {
+	color: white;
+	text-align: left;
+	margin-left: 60px;
+	font-size: 25px;
+	margin-top: -18px;
+}
+#olaeestrela {
+	text-align: center;
+	display: flex;
+	align-items: center;
+
+	gap: 0px;
+}
+#ola {
+	text-align: left;
+	margin-left: 60px;
+	color: white;
+	font-size: 30px;
+	font-weight: bold;
+}
+#estrela {
+	width: 50px;
+	height: 50px;
+}
+.italico {
+	font-style: italic;
+}
+
+#fundo {
+	position: relative;
+	width: 500px;
+	height: 300px;
+	border-right: 1px solid #6f7076;
+	background-color: rgba(30, 30, 30, 0.25);
+	border-radius: 16px;
+	box-shadow: 0 0 20px rgba(40, 215, 255, 0.25),
+		0 0 40px rgba(138, 59, 255, 0.2);
+	text-align: center;
+	justify-content: center;
+	display: flex;
+	flex-direction: column;
+}
+
+#coelhinhonocomputador {
+	position: absolute;
+	bottom: 200px;
+	right: 20px;
+	width: 150px;
+}
+
+#sobremim {
+	position: relative;
+	height: 100vh;
+	margin-top: 2px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+#coelhinhoestudando {
+	position: absolute;
+	margin-bottom: 250px;
+	margin-left: 20px;
+	width: 150px;
+}
+#sobremim h2 {
+	color: white;
+	font-size: 40px;
+}
+
+#sobremim p {
+	color: white;
+	font-size: 20px;
+	width: 80vh;
+}
+
+.texto {
+	align-items: center;
+	justify-content: center;
+}
+
+.colchetes {
+	display: flex;
+	flex-direction: row;
+	width: 250px;
+}
+
+.colchetesicon {
+	display: flex;
+	align-items: center;
+	margin-top: 100px;
+}
+
+#conhecimentos {
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+#conhecimentos h2 {
+	color: white;
+	font-size: 40px;
+	margin-right: 120px;
+}
+
+#quadro {
+	position: relative;
+	width: 450x;
+	height: 450px;
+	align-items: center;
+	justify-content: center;
+	display: flex;
+}
+
+#coelhinholupa {
+	position: absolute;
+	width: 300px;
+	margin-right: 550px;
+	margin-top: 250px;
+}
+
+.icon-conhecimentos1 {
+	position: absolute;
+	display: flex;
+	justify-content: center;
+	gap: 50px;
+	width: 100px;
+	height: 120px;
+	margin-bottom: 20px;
+}
+
+.icon-conhecimentos2 {
+	position: absolute;
+	display: flex;
+	justify-content: center;
+	gap: 50px;
+	margin-top: 180px;
+	width: 100px;
+	height: 120px;
+}
+
+#card2 {
+	position: relative;
+	width: 500px;
+	height: 300px;
+
+	background-color: rgba(30, 30, 30, 0.25);
+	border-radius: 16px;
+	box-shadow: 0 0 20px rgba(40, 215, 255, 0.25),
+		0 0 40px rgba(138, 59, 255, 0.2);
+	text-align: center;
+	justify-content: center;
+	display: flex;
+}
+
+#projetos {
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+#coelhinhoprojetos {
+	position: absolute;
+	margin-top: 20px;
+	margin-right: 500px;
+	width: 240px;
+	height: 360px;
+}
+#pastaaberta {
+	width: 100px;
+	position: absolute;
+	margin-right: 280px;
+	margin-top: 120px;
+}
+
+#textoeicon {
+	margin-right: 120px;
+	display: flex;
+	gap: 20px;
+}
+
+#projetos h2 {
+	color: white;
+	font-size: 40px;
+	display: flex;
+	flex-direction: column;
+	margin-right: 120px;
+}
+
+a #github {
+	position: absolute;
+	width: 300px;
+	margin-left: 115px;
+	margin-top: 50px;
+}
+
+a #github:hover {
+	width: 310px;
+}
+
+#setagithub {
+	width: 100px;
+	height: 80px;
+}
+
+#setaetexto {
+	display: flex;
+	margin-top: 150px;
+	margin-left: 150px;
+}
+
+#setaetexto p {
+	color: white;
+	margin-top: 50px;
+}
+#estrelinhas {
+	position: absolute;
+	width: 70px;
+	height: 70px;
+	margin-left: 400px;
+	margin-top: 120px;
+}
+
+#hacademico h2 {
+	font-size: 40px;
+}
+
+#hacademico {
+	position: relative;
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+#coelhinhohistorico {
+	width: 400px;
+	height: 400px;
+}
+
+.asteristico {
+	width: 50px;
+	height: 50px;
+}
+#asteristicodiv {
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+.asteristicoetexto {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+}
+
+#coelhinhoeasteristico {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.historicop {
+	color: white;
+	font-size: 18px;
+}
+
+#contato {
+	position: relative;
+	height: 100vh;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+}
+
+#coelhinhotelefone {
+	width: 350px;
+	height: 350px;
+	margin-right: 50px;
+}
+
+#contato h2 {
+	font-size: 40px;
+}
+
+.item-contato {
+	display: flex;
+	gap: 2px;
+	flex-direction: column;
+}
+
+.icone {
+	width: 120px;
+}
+.infoeicone {
+	display: flex;
+	align-items: center;
+}
+
+.infoeicone p {
+	color: white;
+}
+
+.infoeicone p a {
+	color: white;
+	text-decoration: none;
+}
+
+.coelhinhoeicones {
+	display: flex;
+}
+
+footer {
+	border-top: solid 3px white;
+
+	background: #130a2d;
+	background: radial-gradient(
+		circle,
+		rgba(19, 10, 45, 1) 0%,
+		rgba(7, 52, 92, 0) 0%,
+		rgba(19, 10, 45, 1) 0%
+	);
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+	height: 200px;
+}
+#h2eicon {
+	display: flex;
+	align-items: center;
+	gap: 20px;
+	margin-top: 20px;
+}
+footer h2 {
+	color: white;
+}
+#coelhinhofooter {
+	width: 35px;
+}
+
+footer p {
+	font-size: 15px;
+}
+
+#contato {
+	display: flex;
+	flex-direction: column;
+}
+
+.iconfooter {
+	width: 20px;
+}
+#icontelefone {
+	width: 16px;
+}
+#hashtagicon {
+	width: 20px;
+}
+
+footer ul {
+	margin-top: 0;
+}
+footer li {
+	justify-content: center;
+	align-items: center;
+	display: flex;
+	gap: 10px;
+	color: white;
+}
+
+footer li a {
+	text-decoration: none;
+	align-items: center;
+	display: flex;
+	gap: 10px;
+}
